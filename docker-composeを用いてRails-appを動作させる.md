@@ -1,8 +1,8 @@
 ## 必要なファイルを準備
 
-    - Dockerfile
-    - Gemfile.lock（中身を消す）
-    - docker-compose.yml
+- Dockerfile
+- Gemfile.lock（中身を消す）
+- docker-compose.yml
     
 ## docker-compose runでビルドしてみる
 
@@ -1081,7 +1081,7 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 
 ## 参考
 
-    - https://docs.docker.com/compose/rails/#connect-the-database
-    - https://qiita.com/rock619/items/18fa31aad38400e0c02e
-    - https://qiita.com/akirakudo/items/16a01271b0a39316e439
-    - https://github.com/akirakudo/heroku-docker-rails-51 （フォルダ構成を参考にした）
+- https://docs.docker.com/compose/rails/#connect-the-database
+- https://qiita.com/rock619/items/18fa31aad38400e0c02e
+- https://qiita.com/akirakudo/items/16a01271b0a39316e439
+- https://github.com/akirakudo/heroku-docker-rails-51 （フォルダ構成を参考にした）
